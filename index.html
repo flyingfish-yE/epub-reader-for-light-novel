@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ZH-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>reader</title>
+  </head>
+  <body>
+    <input type="file" id="epubInput" accept=".epub" />
+    <h1 id="title"></h1>
+    <div id="nav">
+      <button id="prevBtn">上一节</button>
+      <span id="pageInfo"></span>
+      <button id="nextBtn">下一节</button>
+      <button id="tocBtn">目录</button>
+    </div>
+    <ul id="tocList" hidden></ul>
+    <div id="chapter"></div>
+    <div id="imgPanel" hidden>
+      <label>宽度
+        <input type="range" id="widthSlider" min="10" max="100" value="100">
+        <span id="widthValue">100%</span>
+      </label>
+      <div>
+        <button data-align="left">往左</button>
+        <button data-align="center">居中</button>
+        <button data-align="right">往右</button>
+      </div>
+      <div>
+        <button id="fitBtn">适应屏幕 </button>
+        <button id="resetBtn">重置</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
